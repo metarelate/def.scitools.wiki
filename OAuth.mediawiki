@@ -1,0 +1,5 @@
+<code>ldregistry.client-id  = {1}</code>
+
+<code>ldregistry.client-secret = {1}</code>
+
+<code>ldregistry.usehttps = true</code>
