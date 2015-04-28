@@ -3,7 +3,7 @@
 # obtain a linux host linked to a domain 
 # obtain a certificate for secure connections to this domain
 # build the java project, using:
-## mvn clean package -Dmaven.test.skip=true
+## <code>mvn clean package -Dmaven.test.skip=true</code>
 # build the SOURCE tarball, containing the contents of rpm/SOURCES/scitcf-x
 ## <code>tar -cvhf rpm/SOURCES/registry-core-tt-acv-{x}.tar.gz rpm/SOURCES/scitcf-x</code>
 # build the scitcf rpm
