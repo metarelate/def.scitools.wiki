@@ -2,6 +2,8 @@ In order to maintain an adapted version of the registry software, ready to build
 
 This work flow describes how these changes and the ongoing development of the core registry can be managed together.
 
+The aim is to have a git project which shares the commit history with the core project, up to a defined point.  The final commits in this project are customisations and packaging set up which are ready to replay whenever the shared history with registry-core is updated.
+
 ## Initial Set Up
 
 * Create a new git repository with no commits
