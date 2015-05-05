@@ -1,5 +1,3 @@
-== Deployment process ==
-
 # obtain a linux host linked to a domain 
 # obtain a certificate for secure connections to this domain
 # build the java project, using:
