@@ -14,4 +14,5 @@
 # deploy the new scitcf-{x} RPM
 ## configure nginx to enable https and pass through to tomcat [[nginx]]
 
+[[DeploymentProcess]]
 [[CodeMaintenance]]
